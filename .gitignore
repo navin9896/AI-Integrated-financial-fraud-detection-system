@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit configurations and cache
+.streamlit/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Project local artifacts (data, models, and reports generated locally)
+data/processed/
+data/synthetic/
+models/trained/
+models/saved_encoders/
+reports/*.log
+reports/*.png
+reports/*.txt
+reports/*.csv
+data/raw/
